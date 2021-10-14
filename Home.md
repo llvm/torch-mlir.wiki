@@ -1,3 +1,3 @@
 
 ## Debugging
-### Quick E2E debugging walk through
+### Basic E2E debugging walk through
