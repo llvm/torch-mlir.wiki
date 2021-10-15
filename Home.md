@@ -1,5 +1,5 @@
 
 ## Talks 
-- High level introduction to torch-mlir [here](https://www.youtube.com/watch?v=QbNkex-gizs). Technical parts start from 25:29.
+- MLIR ODM: introduction to torch-mlir [recording](https://www.youtube.com/watch?v=QbNkex-gizs) and [slides](https://docs.google.com/presentation/d/1ZhzfE4EK6XV7AdQTYicrsE_OYjkER_yiB0vBeszRfzY/edit#slide=id.gf56404f79c_1_55). 
 - Basic E2E debugging walk-through [here](https://www.youtube.com/watch?v=E5epCJOtrf8)
 
