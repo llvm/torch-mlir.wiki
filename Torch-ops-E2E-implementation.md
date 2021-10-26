@@ -3,14 +3,14 @@ https://github.com/llvm/torch-mlir/pull/294
 
 ## Major steps
 ### Step 1. Update ods
-Update torch_ods_gen.py with the new op and run build_tools/update_torch_ods.sh to generate the ods. Running build_tools/update_torch_ods.sh would dump all the operators with schema into JITOperatorRegistryDump.txt. It’s convenient to look for ops signatures and operands names in that file. 
+Update torch_ods_gen.py with the new op and run [update_torch_ods.sh](https://github.com/llvm/torch-mlir/blob/main/build_tools/update_torch_ods.sh) to generate the ods. Running `update_torch_ods.sh` would dump all the operators with schema into `JITOperatorRegistryDump.txt`. It’s convenient to look for ops signatures and operands names in that file. 
 
 ### Step 2. Propagate shapes with RefineTypes pass
-The RefineTypes pass propagates refined tensor types across the entire program. Each visit function infers the output tensor shape and element type based on the input. It’s necessary to make sure the new op is handled correctly by this pass. If existing helpers can’t be reused and new code logic is added, unit tests like those in test/Dialect/Torch/refine-types.mlir are needed. The unit tests use LLVM’s FileCheck and MLIR provides a script mlir/utils/generate-test-checks.py to generate FileCheck statements.
+The RefineTypes pass propagates refined tensor types across the entire program. Each visit function infers the output tensor shape and element type based on the input. It’s necessary to make sure the new op is handled correctly by this pass. If existing helpers can’t be reused and new code logic is added, unit tests like those in [test/Dialect/Torch/refine-types.mlir](https://github.com/llvm/torch-mlir/blob/main/test/Dialect/Torch/refine-types.mlir) are needed. The unit tests use LLVM’s FileCheck and MLIR provides a script [mlir/utils/generate-test-checks.py](https://github.com/llvm/llvm-project/blob/main/mlir/utils/generate-test-checks.py) to generate [FileCheck](https://llvm.org/docs/CommandGuide/FileCheck.html) statements.
 
 ### Step 3. Torch ops lowering
-Lower to Linalg
-Lowing torch dialect to Linalg dialect. Here is a high level introduction about Linalg ops. The most commonly used op is linalg.generic. Constructing a linalg.generic op requires indexing maps, iterator types, input/output tensors and a compute payload. Among those components, the indexing map is probably the hardest to grasp. It is a list of affine maps defining how each operand tensor is iterated. The Linalg.generic op anatomy tutorial covers the basics of this concept.
+#### Lower to Linalg
+Lowing torch dialect to Linalg dialect. [Here](https://mlir.llvm.org/docs/Dialects/Linalg/#high-level-description-of-linalg-opsa-namelinalg_opsa) is a high level introduction about Linalg ops. The building block is the `linalg.generic` op which consists of indexing maps, iterator types, input/output tensors and a compute payload. You would want to get familiar with the concept of [affine map](https://mlir.llvm.org/docs/Dialects/Affine/#affine-expressions). The `linalg.generic` op anatomy [tutorial](https://www.youtube.com/watch?v=PdQPlPudT90&list=PLHPjgRtRcfTpVGFMrLP2KQyXhvtSQiiai&index=1) covers the basics of `linalg.generic` from a user's perspective.
 
 # Delivering Code
 1. The codebase follows the LLVM’s coding conventions.The following items might be the most frequently used rules: 
