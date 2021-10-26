@@ -1,6 +1,6 @@
 ## Tutorials
-- Basic E2E debugging walk-through [here](https://www.youtube.com/watch?v=E5epCJOtrf8&t=1556s)
 - Linalg.generic op introduction [here](https://www.youtube.com/watch?v=PdQPlPudT90)
+- Basic E2E debugging walk-through [here](https://www.youtube.com/watch?v=E5epCJOtrf8&t=1556s)
 
 ## Example PR
 https://github.com/llvm/torch-mlir/pull/294
