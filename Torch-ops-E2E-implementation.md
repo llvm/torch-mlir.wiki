@@ -24,3 +24,6 @@ The `Torch` dialect needs to be lowered to [Linalg](https://mlir.llvm.org/docs/D
 4. Use `git clang-format HEAD~1` to automatically format your commit.
 5. Rebase on `HEAD` before delivering. 
 
+## Tutorials
+- Basic E2E debugging walk-through [here](https://www.youtube.com/watch?v=E5epCJOtrf8&t=1556s)
+- Linalg.generic op introduction [here](https://www.youtube.com/watch?v=PdQPlPudT90)
