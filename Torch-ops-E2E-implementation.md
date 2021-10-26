@@ -1,6 +1,3 @@
-## Example PR
-https://github.com/llvm/torch-mlir/pull/294
-
 ## Major steps
 ### Step 1. Update ods
 Update [torch_ods_gen.py](https://github.com/llvm/torch-mlir/blob/main/python/torch_mlir/dialects/torch/importer/jit_ir/build_tools/torch_ods_gen.py) with the new op and run [update_torch_ods.sh](https://github.com/llvm/torch-mlir/blob/main/build_tools/update_torch_ods.sh) to generate the ods. Running `update_torch_ods.sh` would dump all the operators with schema into `JITOperatorRegistryDump.txt`. It’s convenient to look for ops signatures and operands names in that file. 
@@ -23,6 +20,9 @@ The `Torch` dialect needs to be lowered to [Linalg](https://mlir.llvm.org/docs/D
 3. Squash all the commits into one, including the commits addressing review comments.
 4. Use `git clang-format HEAD~1` to automatically format your commit.
 5. Rebase on `HEAD` before delivering. 
+
+## Example PR
+https://github.com/llvm/torch-mlir/pull/294
 
 ## Tutorials
 - Basic E2E debugging walk-through [here](https://www.youtube.com/watch?v=E5epCJOtrf8&t=1556s)
