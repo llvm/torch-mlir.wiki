@@ -21,6 +21,6 @@ Lowing torch dialect to Linalg dialect. [Here](https://mlir.llvm.org/docs/Dialec
 - [avoid-braces-on-simple-single-statement-bodies-of-if-else-loop-statements](https://llvm.org/docs/CodingStandards.html#don-t-use-braces-on-simple-single-statement-bodies-of-if-else-loop-statements)
 2. Try to refactor and reuse existing code/helpers when working on RefineTypes and TorchToLinalg lowering for easier maintenance, testing and better readability. Try not to copy & paste existing code.
 3. Squash all the commits into one, including the commits addressing review comments.
-4. Use git clang-format HEAD~1 to automatically format your commit.
+4. Use `git clang-format HEAD~1` to automatically format your commit.
 5. Rebase on HEAD before delivering. 
 
