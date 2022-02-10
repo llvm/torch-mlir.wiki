@@ -1,7 +1,6 @@
 ## Contributing
-- How to add end-to-end support for new Torch ops [wiki](https://github.com/llvm/torch-mlir/wiki/Torch-ops-E2E-implementation)
-
 - Coding style [guideline](https://github.com/llvm/torch-mlir/wiki/Coding-Style)
+- How to add end-to-end support for new Torch ops [wiki](https://github.com/llvm/torch-mlir/wiki/Torch-ops-E2E-implementation)
 
 ## Talks 
 - MLIR ODM: introduction to torch-mlir [recording](https://www.youtube.com/watch?v=QbNkex-gizs) and [slides](https://docs.google.com/presentation/d/1ZhzfE4EK6XV7AdQTYicrsE_OYjkER_yiB0vBeszRfzY/edit#slide=id.gf56404f79c_1_55). 
