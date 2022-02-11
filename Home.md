@@ -1,5 +1,6 @@
 ## Contributing
 - Coding style [guideline](https://github.com/llvm/torch-mlir/wiki/Coding-Style)
+- Testing (TODO: add guidelines)
 - How to add end-to-end support for new Torch ops [wiki](https://github.com/llvm/torch-mlir/wiki/Torch-ops-E2E-implementation)
 
 ## Talks 
