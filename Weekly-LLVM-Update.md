@@ -7,8 +7,8 @@ See notes [here](https://github.com/llvm/torch-mlir/blob/main/docs/development.m
 
 | Week | Name | Github Username |
 | --- | --- | --- |
-| October 17th | Sean Silva | [silvasean](https://github.com/silvasean) |
-| October 24th | Ramiro Leal-Cavazos | [ramiro050](https://github.com/ramiro050) |
+| October 17th | Ramiro Leal-Cavazos | [ramiro050](https://github.com/ramiro050) |
+| October 24th | Sean Silva | [silvasean](https://github.com/silvasean) |
 | October 31st | Tanyo Kwok | [tanyokwok](https://github.com/tanyokwok) |
 | November 7th | Xiafei Qiu | [qiuxiafei](https://github.com/qiuxiafei) |
 | November 14th | Gaurav Shukla | [Shukla-Gaurav](https://github.com/Shukla-Gaurav) |
