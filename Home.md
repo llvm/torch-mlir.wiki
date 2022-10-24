@@ -8,3 +8,5 @@
 - Basic E2E debugging walk-through [here](https://www.youtube.com/watch?v=E5epCJOtrf8)
 - Linalg.generic op introduction [here](https://www.youtube.com/watch?v=PdQPlPudT90&t=5s)
 
+## Miscellaneous
+ - LLVM update [schedule](https://github.com/llvm/torch-mlir/wiki/Weekly-LLVM-Update)
