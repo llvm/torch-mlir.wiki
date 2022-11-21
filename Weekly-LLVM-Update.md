@@ -14,5 +14,7 @@ See notes [here](https://github.com/llvm/torch-mlir/blob/main/docs/development.m
 | November 14th | Gaurav Shukla | [Shukla-Gaurav](https://github.com/Shukla-Gaurav) |
 | November 21st | Vivek Khandelwal | [vivekkhandelwal1](https://github.com/vivekkhandelwal1) |
 | November 28th | Eric Kunze | [eric-k256](https://github.com/eric-k256) |
+| December 5th | Ramiro Leal-Cavazos | [ramiro050](https://github.com/ramiro050) |
+| December 12th | Sean Silva | [silvasean](https://github.com/silvasean) |
 
 Backup: Stella Laurenzo ([stellaraccident](https://github.com/stellaraccident))
