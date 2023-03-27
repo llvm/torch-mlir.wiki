@@ -19,17 +19,27 @@ See notes [here](https://github.com/llvm/torch-mlir/blob/main/docs/development.m
 | 2022-12-19 | Tanyo Kwok | [tanyokwok](https://github.com/tanyokwok) |
 | 2022-12-26 | Xiafei Qiu | [qiuxiafei](https://github.com/qiuxiafei) |
 | 2023-01-02 | Gaurav Shukla | [Shukla-Gaurav](https://github.com/Shukla-Gaurav) |
-| 2023-01-09  | Vivek Khandelwal | [vivekkhandelwal1](https://github.com/vivekkhandelwal1) |
-| 2023-01-16  | Eric Kunze | [eric-k256](https://github.com/eric-k256) |
-| 2023-01-23  | Ramiro Leal-Cavazos | [ramiro050](https://github.com/ramiro050) |
+| 2023-01-09 | Vivek Khandelwal | [vivekkhandelwal1](https://github.com/vivekkhandelwal1) |
+| 2023-01-16 | Eric Kunze | [eric-k256](https://github.com/eric-k256) |
+| 2023-01-23 | Ramiro Leal-Cavazos | [ramiro050](https://github.com/ramiro050) |
 | 2023-01-30 | Sean Silva | [silvasean](https://github.com/silvasean) |
 | 2022-02-06 | Tanyo Kwok | [tanyokwok](https://github.com/tanyokwok) |
 | 2022-02-13 | Xiafei Qiu | [qiuxiafei](https://github.com/qiuxiafei) |
 | 2023-02-20 | Gaurav Shukla | [Shukla-Gaurav](https://github.com/Shukla-Gaurav) |
-| 2023-02-27  | Vivek Khandelwal | [vivekkhandelwal1](https://github.com/vivekkhandelwal1) |
-| 2023-03-06  | Eric Kunze | [eric-k256](https://github.com/eric-k256) |
-| 2023-03-13  | Ramiro Leal-Cavazos | [ramiro050](https://github.com/ramiro050) |
+| 2023-02-27 | Vivek Khandelwal | [vivekkhandelwal1](https://github.com/vivekkhandelwal1) |
+| 2023-03-06 | Eric Kunze | [eric-k256](https://github.com/eric-k256) |
+| 2023-03-13 | Ramiro Leal-Cavazos | [ramiro050](https://github.com/ramiro050) |
 | 2023-03-20 | Sean Silva | [silvasean](https://github.com/silvasean) |
 | 2022-03-27 | Tanyo Kwok | [tanyokwok](https://github.com/tanyokwok) |
+| 2022-04-03 | Xiafei Qiu | [qiuxiafei](https://github.com/qiuxiafei) |
+| 2023-04-10 | Gaurav Shukla | [Shukla-Gaurav](https://github.com/Shukla-Gaurav) |
+| 2023-04-17 | Vivek Khandelwal | [vivekkhandelwal1](https://github.com/vivekkhandelwal1) |
+| 2023-04-24 | Eric Kunze | [eric-k256](https://github.com/eric-k256) |
+| 2023-05-01 | Ramiro Leal-Cavazos | [ramiro050](https://github.com/ramiro050) |
+| 2023-05-08 | Sean Silva | [silvasean](https://github.com/silvasean) |
+| 2022-05-15 | Tanyo Kwok | [tanyokwok](https://github.com/tanyokwok) |
+| 2022-05-22 | Xiafei Qiu | [qiuxiafei](https://github.com/qiuxiafei) |
+| 2023-05-29 | Gaurav Shukla | [Shukla-Gaurav](https://github.com/Shukla-Gaurav) |
+
 
 Backup: Stella Laurenzo ([stellaraccident](https://github.com/stellaraccident))
