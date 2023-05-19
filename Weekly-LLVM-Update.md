@@ -40,6 +40,15 @@ See notes [here](https://github.com/llvm/torch-mlir/blob/main/docs/development.m
 | 2022-05-15 | Tanyo Kwok | [tanyokwok](https://github.com/tanyokwok) |
 | 2022-05-22 | Xiafei Qiu | [qiuxiafei](https://github.com/qiuxiafei) |
 | 2023-05-29 | Gaurav Shukla | [Shukla-Gaurav](https://github.com/Shukla-Gaurav) |
+| 2023-06-05 | Vivek Khandelwal | [vivekkhandelwal1](https://github.com/vivekkhandelwal1) |
+| 2023-06-12 | -- | -- |
+| 2023-06-19 | Ramiro Leal-Cavazos | [ramiro050](https://github.com/ramiro050) |
+| 2023-06-26 | Sean Silva | [silvasean](https://github.com/silvasean) |
+| 2022-07-03 | Tanyo Kwok | [tanyokwok](https://github.com/tanyokwok) |
+| 2022-07-10 | Xiafei Qiu | [qiuxiafei](https://github.com/qiuxiafei) |
+| 2023-07-17 | Gaurav Shukla | [Shukla-Gaurav](https://github.com/Shukla-Gaurav) |
+| 2023-07-24 | Vivek Khandelwal | [vivekkhandelwal1](https://github.com/vivekkhandelwal1) |
+| 2023-07-31 | Eric Kunze | [eric-k256](https://github.com/eric-k256) |
 
 
 Backup: Stella Laurenzo ([stellaraccident](https://github.com/stellaraccident))
