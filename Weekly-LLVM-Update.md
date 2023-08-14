@@ -55,7 +55,7 @@ See notes [here](https://github.com/llvm/torch-mlir/blob/main/docs/development.m
 | 2022-08-28 | Xiafei Qiu | [qiuxiafei](https://github.com/qiuxiafei) |
 | 2023-09-04 | Gaurav Shukla | [Shukla-Gaurav](https://github.com/Shukla-Gaurav) |
 | 2023-09-11 | Vivek Khandelwal | [vivekkhandelwal1](https://github.com/vivekkhandelwal1) |
-| 2023-09-18 | Abhishek Varma | [Abhishek-Varma](https://github.com/Abhishek-Varma) |
+| 2023-09-18 | Eric Kunze | [eric-k256](https://github.com/eric-k256) |
 | 2023-09-25 | Ramiro Leal-Cavazos | [ramiro050](https://github.com/ramiro050) |
 | 2023-10-02 | Sean Silva | [silvasean](https://github.com/silvasean) |
 | 2022-10-09 | Tanyo Kwok | [tanyokwok](https://github.com/tanyokwok) |
